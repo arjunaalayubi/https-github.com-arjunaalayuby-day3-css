@@ -1,0 +1,31 @@
+/* style3.css */
+/* ====== CSS Eksternal ====== */
+
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  color: darkblue;
+  text-align: center;
+}
+
+p {
+  color: #333;
+  margin-left: 30px;
+}
+
+a:link {
+  color: green;
+}
+a:visited {
+  color: purple;
+}
+a:hover {
+  color: red;
+  text-decoration: underline;
+}
+a:active {
+  color: orange;
+}

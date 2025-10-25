@@ -1,0 +1,65 @@
+<!-- latihan3.html -->
+<html>
+<head>
+  <title>Latihan CSS Day 3</title>
+
+  <!-- Hubungkan file CSS eksternal -->
+  <link rel="stylesheet" type="text/css" href="style3.css">
+
+  <!-- ====== CSS Internal ====== -->
+  <style>
+    /* Warna heading h4-h6 dan class */
+    h4, h5, h6 {
+      color: darkgreen;
+      text-align: left;
+    }
+
+    .teks-kanan {
+      text-align: right;
+      color: darkred;
+    }
+
+    .teks-tengah {
+      text-align: center;
+      color: blueviolet;
+    }
+
+    #spesial {
+      font-weight: bold;
+      color: brown;
+      background-color: #ffdead;
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Latihan CSS - Day 3</h1>
+  <h2>Belajar Menggabungkan CSS</h2>
+  <h3>Contoh penggunaan berbagai style</h3>
+
+  <p>Ini paragraf pertama menggunakan <b>CSS eksternal</b>. 
+  Warna teks dan margin diatur dari file <i>style3.css</i>.</p>
+
+  <p class="teks-tengah">Paragraf ini menggunakan <b>class .teks-tengah</b> dari CSS internal.</p>
+
+  <p class="teks-kanan">Paragraf ini menggunakan <b>class .teks-kanan</b>.</p>
+
+  <p id="spesial">Ini paragraf dengan <b>ID #spesial</b> — memiliki latar belakang dan gaya khusus.</p>
+
+  <h4>Judul 4 - Dari CSS internal</h4>
+  <h5>Judul 5 - Dari CSS internal</h5>
+  <h6>Judul 6 - Dari CSS internal</h6>
+
+  <!-- ====== Inline CSS ====== -->
+  <p style="color: sienna; margin-left: 50px; font-style: italic;">
+    Paragraf ini menggunakan <b>inline CSS</b> langsung pada tag HTML.
+  </p>
+
+  <hr>
+
+  <p>Lihat juga link berikut:
+    <a href="https://github.com/arjunaalayubi/pemrograman-web" target="_blank">Kunjungi Github</a>
+  </p>
+</body>
+</html>
